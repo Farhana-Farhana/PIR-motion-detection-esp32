@@ -1,7 +1,6 @@
-# 🚶 PIR Motion Detection System using ESP32
+# 🚶 PIR Motion Detection System (ESP32)
 
-This project implements a **motion detection system** using a PIR (Passive Infrared) sensor and ESP32.
-It detects human movement based on infrared radiation and provides a visual indication using an LED.
+This project implements a **motion detection system** using a PIR (Passive Infrared) sensor and ESP32 DevKit V1. It detects human movement based on infrared radiation and provides a visual indication using an LED.
 
 ---
 
@@ -16,7 +15,7 @@ It detects human movement based on infrared radiation and provides a visual indi
 
 ## ⚙️ Components Used
 
-* ESP32
+* ESP32 DevKit V1
 * PIR Motion Sensor (HC-SR501)
 * LED
 * Breadboard
@@ -65,7 +64,7 @@ void loop() {
 
 ---
 
-## 🔌 Wiring / Circuit Connections
+## 🔌 Wiring Connections
 
 ### 🧠 PIR Sensor (HC-SR501)
 
@@ -83,15 +82,6 @@ void loop() {
 | ----------- | ------------------ |
 | Anode (+)   | GPIO 2             |
 | Cathode (–) | GND                |
-
----
-
-## 📊 Pin Configuration Summary
-
-| Component  | ESP32 Pin |
-| ---------- | --------- |
-| PIR Sensor | GPIO 4    |
-| LED        | GPIO 2    |
 
 ---
 
